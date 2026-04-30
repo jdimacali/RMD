@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Navbar } from "./_components/layout/Navbar";
 import { Footer } from "./_components/layout/Footer";
 import { Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -88,6 +89,7 @@ export default function RootLayout({
         <Navbar />
         <main className="relative pt-12">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
